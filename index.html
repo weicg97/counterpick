@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="robots" content="noindex" />
+    <!-- Keeps this address out of requests for pictures and links. -->
+    <meta name="referrer" content="no-referrer" />
+    <meta name="theme-color" content="#2b3337" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#14191b" media="(prefers-color-scheme: dark)" />
+    <!-- "Add to Home Screen" opens the app full screen with this icon. -->
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="icon" href="./icon-512.png" />
+    <link rel="apple-touch-icon" href="./icon-180.png" />
+    <title>Counterpick</title>
+    <script type="module" crossorigin src="./lock.js"></script>
+    <link rel="stylesheet" crossorigin href="./index.css">
+  </head>
+  <body>
+    <!-- The app replaces everything in here. -->
+    <div id="root">
+      <main class="screen lock">
+        <header class="head"><h1>Counterpick</h1></header>
+        <div class="field"><img src="./icon-512.png" alt="" /></div>
+        <form class="panel" hidden>
+          <div class="message">
+            <h2><label for="password">Enter the password</label></h2>
+            <p role="status">You only need it once on this device.</p>
+          </div>
+          <!-- Shown as it is typed, because several words are hard to type blind. -->
+          <input
+            id="password"
+            type="text"
+            autocapitalize="none"
+            autocomplete="off"
+            autocorrect="off"
+            spellcheck="false"
+            enterkeyhint="go"
+            required
+          />
+          <button class="btn big pokemon">Open</button>
+        </form>
+      </main>
+    </div>
+  </body>
+</html>

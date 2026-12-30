@@ -1,0 +1,12 @@
+{
+  "name": "Counterpick",
+  "short_name": "Counterpick",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#2b3337",
+  "theme_color": "#2b3337",
+  "icons": [
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
